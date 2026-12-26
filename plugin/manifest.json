@@ -1,0 +1,32 @@
+{
+  "manifestVersion": 5,
+  "id": "local.photoshop.mcp.bridge",
+  "name": "MCP Bridge",
+  "version": "1.0.0",
+  "main": "index.html",
+  "host": {
+    "app": "PS",
+    "minVersion": "25.0.0",
+    "data": { "apiVersion": 2, "loadEvent": "startup" }
+  },
+  "entrypoints": [
+    {
+      "type": "panel",
+      "id": "bridge",
+      "label": { "default": "MCP Bridge" },
+      "minimumSize": { "width": 230, "height": 150 },
+      "preferredDockedSize": { "width": 260, "height": 190 },
+      "icons": [
+        { "width": 23, "height": 23, "path": "icons/panel.png", "scale": [1, 2], "theme": ["all"] }
+      ]
+    }
+  ],
+  "icons": [
+    { "width": 48, "height": 48, "path": "icons/plugin.png", "scale": [1, 2], "theme": ["all"], "species": ["pluginList"] }
+  ],
+  "requiredPermissions": {
+    "network": { "domains": ["ws://localhost:47821", "ws://127.0.0.1:47821"] },
+    "localFileSystem": "fullAccess",
+    "allowCodeGenerationFromStrings": true
+  }
+}
